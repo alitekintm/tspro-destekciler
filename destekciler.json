@@ -1,6 +1,17 @@
 {
  "surum": 1,
  "guncelleme": "2026-11-29",
- "destekciler": [],
+ "destekciler": [
+  {
+   "n": 1,
+   "ad": "dfdfdfd",
+   "kademe": "sponsor",
+   "tur": "aylik",
+   "baslangic": "2026-11-29",
+   "bitis": "",
+   "gorsel": "",
+   "baglanti": ""
+  }
+ ],
  "iptal": []
 }
