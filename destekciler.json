@@ -21,6 +21,26 @@
    "bitis": "",
    "gorsel": "gorseller/2.png",
    "baglanti": "www.google.com"
+  },
+  {
+   "n": 3,
+   "ad": "gdgdgd",
+   "kademe": "destekci",
+   "tur": "aylik",
+   "baslangic": "2026-12-01",
+   "bitis": "",
+   "gorsel": "",
+   "baglanti": ""
+  },
+  {
+   "n": 4,
+   "ad": "deneme 2",
+   "kademe": "pro",
+   "tur": "aylik",
+   "baslangic": "2026-12-01",
+   "bitis": "",
+   "gorsel": "",
+   "baglanti": ""
   }
  ],
  "iptal": []
