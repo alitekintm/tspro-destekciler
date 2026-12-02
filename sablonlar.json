@@ -1,25 +1,5 @@
 {
  "surum": 1,
- "sablonlar": [
-  {
-   "kimlik": "deneme",
-   "ad": {
-    "tr": "Deneme",
-    "en": "Trial"
-   },
-   "surum": 1,
-   "pro": false,
-   "tur": "gorsel",
-   "oranlar": [
-    "1:1",
-    "3:4",
-    "4:3"
-   ],
-   "paket": "sablonlar/deneme.tss",
-   "kucuk": "sablonlar/deneme.jpg",
-   "boyut": 300495,
-   "ozet": "2ae983983065695f0c7a416bf1448bde0227628e1414a8607c3bf1af6dd4a922"
-  }
- ],
- "imza": "iAY6iswSgru_VSp3XYyobTbnQsrtvYPe0CW8J9IfNdwWO4UYEHF5fmMTOZfh7axaQq_uhwCKd3JjaxUE8A3iAw"
+ "sablonlar": [],
+ "imza": "GOLeZq6f5HGXQK28J3uejQQIQjxsuQDe7Byf40vSCz5_06fZSGjzLipjzA6Ip5Z1671i3PnoXug7SnpywkaiDA"
 }
