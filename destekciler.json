@@ -1,7 +1,18 @@
 {
  "surum": 1,
  "guncelleme": "2026-12-11",
- "destekciler": [],
+ "destekciler": [
+  {
+   "n": 1,
+   "ad": "Altek",
+   "kademe": "sponsor",
+   "tur": "tek",
+   "baslangic": "2026-12-11",
+   "bitis": "",
+   "gorsel": "gorseller/1.png",
+   "baglanti": ""
+  }
+ ],
  "iptal": [],
- "imza": "BC9K4LPBlpODlQXEAJfnWNdgBOj8_skB8BzJt-HkVMcj0mXyz_09fwETpRDukH2rkHoNpXhslwc9m0YbtCOzDw"
+ "imza": "w7-XYoprA60-qPhnRpSkkGLbug0K3CHQIY-AiNtpBYLiGJpQ7cIZhqL0EgmE66nKu9gAOu9oJD6SWO_N7MJgBw"
 }
