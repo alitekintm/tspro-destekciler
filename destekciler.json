@@ -1,17 +1,7 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-01",
+ "guncelleme": "2026-12-11",
  "destekciler": [
-  {
-   "n": 1,
-   "ad": "dfdfdfd",
-   "kademe": "sponsor",
-   "tur": "aylik",
-   "baslangic": "2026-11-29",
-   "bitis": "",
-   "gorsel": "gorseller/1.png",
-   "baglanti": ""
-  },
   {
    "n": 2,
    "ad": "Ali Tekin",
@@ -21,26 +11,6 @@
    "bitis": "",
    "gorsel": "gorseller/2.png",
    "baglanti": "www.google.com"
-  },
-  {
-   "n": 3,
-   "ad": "gdgdgd",
-   "kademe": "destekci",
-   "tur": "aylik",
-   "baslangic": "2026-12-01",
-   "bitis": "",
-   "gorsel": "",
-   "baglanti": ""
-  },
-  {
-   "n": 4,
-   "ad": "deneme 2",
-   "kademe": "pro",
-   "tur": "aylik",
-   "baslangic": "2026-12-01",
-   "bitis": "",
-   "gorsel": "",
-   "baglanti": ""
   }
  ],
  "iptal": []
