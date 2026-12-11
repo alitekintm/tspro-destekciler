@@ -1,17 +1,6 @@
 {
  "surum": 1,
  "guncelleme": "2026-12-11",
- "destekciler": [
-  {
-   "n": 2,
-   "ad": "Ali Tekin",
-   "kademe": "sponsor",
-   "tur": "aylik",
-   "baslangic": "2026-12-01",
-   "bitis": "",
-   "gorsel": "gorseller/2.png",
-   "baglanti": "www.google.com"
-  }
- ],
+ "destekciler": [],
  "iptal": []
 }
