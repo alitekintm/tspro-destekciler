@@ -1,26 +1,5 @@
 {
  "surum": 1,
- "sablonlar": [
-  {
-   "kimlik": "altin-halka",
-   "ad": {
-    "tr": "Altın Halka",
-    "en": "Golden Ring"
-   },
-   "surum": 1,
-   "pro": true,
-   "tur": "gorsel",
-   "oranlar": [
-    "1:1"
-   ],
-   "saatler": [
-    "gt"
-   ],
-   "paket": "sablonlar/altin-halka.tss",
-   "kucuk": "sablonlar/altin-halka.jpg",
-   "boyut": 1595116,
-   "ozet": "02b0f360f0b604d0b9a5e82fae4a2a181532bd6c6ff0a34d64322b79d39c4d61"
-  }
- ],
- "imza": "xv9wDjMEpL5PeRDsWv50euML73eUD3vKlxgzwhsFOJscNAD2-NpGBS7G1xVlpGW16-Qx8qz_TuwDamYfijg5Bw"
+ "sablonlar": [],
+ "imza": "GOLeZq6f5HGXQK28J3uejQQIQjxsuQDe7Byf40vSCz5_06fZSGjzLipjzA6Ip5Z1671i3PnoXug7SnpywkaiDA"
 }
