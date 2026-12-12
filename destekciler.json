@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-11",
+ "guncelleme": "2026-12-12",
  "destekciler": [
   {
    "n": 2,
@@ -11,8 +11,18 @@
    "bitis": "",
    "gorsel": "gorseller/2.png",
    "baglanti": "https://www.facebook.com/MENDOLU"
+  },
+  {
+   "n": 3,
+   "ad": "hfg",
+   "kademe": "sponsor",
+   "tur": "tek",
+   "baslangic": "2026-12-12",
+   "bitis": "",
+   "gorsel": "gorseller/3.png",
+   "baglanti": "https://www.facebook.com/huseyin.furkan.guler?rdid=jGZZxj1CpMwEUtD2&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1WCfLQWsKd%2F#"
   }
  ],
  "iptal": [],
- "imza": "ICBCmpzPlA917OUciUnaG1n5p9A98GsyTEjuiaq-M-qbBC2oTp_R2LFnyWWwnMpsYam1xVSB34UJxKppE32jAA"
+ "imza": "r9maZJq6tNO5EGGErPxqfUDGz76ScJTTiZ8cPqA71g6EVy6FPYaflvbiOOc_54YhNp8Jh7CU3j4mdotldGmYCw"
 }
