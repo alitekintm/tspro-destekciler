@@ -1,14 +1,14 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-12",
+ "guncelleme": "2026-12-13",
  "destekciler": [
   {
    "n": 2,
    "ad": "DesignerByZaza",
    "kademe": "sponsor",
-   "tur": "aylik",
+   "tur": "tek",
    "baslangic": "2026-12-11",
-   "bitis": "",
+   "bitis": "2027-01-21",
    "gorsel": "gorseller/2.png",
    "baglanti": "https://www.facebook.com/MENDOLU"
   },
@@ -24,5 +24,13 @@
   }
  ],
  "iptal": [],
- "imza": "r9maZJq6tNO5EGGErPxqfUDGz76ScJTTiZ8cPqA71g6EVy6FPYaflvbiOOc_54YhNp8Jh7CU3j4mdotldGmYCw"
+ "ayarlar": {
+  "tek_seferlik_gun": 31,
+  "esikler": {
+   "sponsor": 15,
+   "destekci": 10,
+   "pro": 5
+  }
+ },
+ "imza": "FLHfYPe4nIgjVBoUGB_jVeUbXPu00ZZ_jCwi5HWppHb1hTf9CxC95IhHSO6lFsyodeNYSNU1LOI7Lt4iIcXHBg"
 }
