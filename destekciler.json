@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-13",
+ "guncelleme": "2026-12-14",
  "destekciler": [
   {
    "n": 2,
@@ -21,6 +21,16 @@
    "bitis": "",
    "gorsel": "gorseller/3.png",
    "baglanti": "https://www.facebook.com/huseyin.furkan.guler?rdid=jGZZxj1CpMwEUtD2&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1WCfLQWsKd%2F#"
+  },
+  {
+   "n": 4,
+   "ad": "DLK17",
+   "kademe": "sponsor",
+   "tur": "tek",
+   "baslangic": "2026-12-14",
+   "bitis": "2027-03-05",
+   "gorsel": "gorseller/4.png",
+   "baglanti": ""
   }
  ],
  "iptal": [],
@@ -32,5 +42,5 @@
    "pro": 5
   }
  },
- "imza": "FLHfYPe4nIgjVBoUGB_jVeUbXPu00ZZ_jCwi5HWppHb1hTf9CxC95IhHSO6lFsyodeNYSNU1LOI7Lt4iIcXHBg"
+ "imza": "ntI_btipvtGTmr_GFd3hLMWoSMF6jbsS9MfBF9XPpW_U-pfYPObNZrLtnx91mlnV6TuhgsLyJanxpZwUg8o8Bg"
 }
