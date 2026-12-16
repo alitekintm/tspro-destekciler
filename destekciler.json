@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-15",
+ "guncelleme": "2026-12-16",
  "destekciler": [
   {
    "n": 2,
@@ -31,16 +31,26 @@
    "bitis": "2027-03-05",
    "gorsel": "gorseller/4.png",
    "baglanti": "https://www.facebook.com/suat.sahan.2025"
+  },
+  {
+   "n": 5,
+   "ad": "YLZ DESIGN",
+   "kademe": "sponsor",
+   "tur": "tek",
+   "baslangic": "2026-12-16",
+   "bitis": "2027-01-16",
+   "gorsel": "gorseller/5.png",
+   "baglanti": "https://www.instagram.com/_ylzdesign"
   }
  ],
  "iptal": [],
  "ayarlar": {
+  "tek_seferlik_gun": 31,
   "esikler": {
-   "pro": 10,
+   "sponsor": 30,
    "destekci": 20,
-   "sponsor": 30
-  },
-  "tek_seferlik_gun": 31
+   "pro": 10
+  }
  },
- "imza": "gS7HxsRJM6oO38oRah11Zhvh7SRK-xSrd2iDVGNc3O-6vbmGHNp14uLNkMFH1OzymtkTtvIQMBRdmZpPHR1SDQ"
+ "imza": "j_e2norNVikJJZIlgYkeTfgwc69dnFucSCKRdMqQY3m_jHvCBwCygMSmtDr7eo_Nz758hruSSjH1v1fpMTEwAQ"
 }
